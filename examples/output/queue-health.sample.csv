@@ -1,0 +1,3 @@
+ServerName,Identity,DeliveryType,NextHopDomain,Status,MessageCount,Velocity,Risk,LastError,CheckedAt
+EXCH01,EXCH01\Submission,Undefined,Submission,Ready,12,0,Normal,,2026-05-26T09:00:00
+EXCH02,EXCH02\45201,SmtpDeliveryToMailbox,example.mail.onmicrosoft.com,Retry,248,0,Warning,"451 4.4.0 DNS query failed",2026-05-26T09:00:00

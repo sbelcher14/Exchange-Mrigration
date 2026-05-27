@@ -1,0 +1,4 @@
+DisplayName,Alias,UserPrincipalName,BatchName,Status,StatusDetail,PercentComplete,SourceDatabase,TargetDatabase,TotalMailboxSize,BadItemsEncountered,QueuedHours,MigrationRisk
+Alex Morgan,amorgan,amorgan@example.com,Wave-03,Completed,Completed,100,DB01,EXO Mailbox Database,4.8 GB,0,0.6,Normal
+Jordan Lee,jlee,jlee@example.com,Wave-03,InProgress,CopyingMessages,72,DB02,EXO Mailbox Database,11.2 GB,1,2.1,Normal
+Taylor Rivera,trivera,trivera@example.com,Wave-03,Suspended,RelinquishedWlmStall,45,DB02,EXO Mailbox Database,18.9 GB,0,14.5,ActionRequired

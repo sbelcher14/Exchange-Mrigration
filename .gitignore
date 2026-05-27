@@ -1,0 +1,36 @@
+# PowerShell runtime artifacts
+*.ps1xml
+*.clixml
+*.transcript.txt
+*.jsonl
+
+# Toolkit output
+output/**
+logs/**
+reports/**
+exports/**
+!output/.gitkeep
+!logs/.gitkeep
+
+# Secrets and local configuration
+*.key
+*.pem
+*.pfx
+*.cer
+*.crt
+*.cred
+*.secret
+*.secrets.psd1
+.env
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test and build artifacts
+TestResults/
+coverage/
+*.zip
+*.nupkg
